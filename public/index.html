@@ -1,0 +1,11 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><link rel="stylesheet" href="app.css"><title>Masuk · Running Man Investment Game</title></head>
+<body class="center"><main class="narrow">
+<h1>Running Man<br>The Investment Game</h1>
+<form id="join">
+  <label>Kode room<input name="room" required maxlength="5" autocapitalize="characters" autocomplete="off" class="code"></label>
+  <label>PIN Anda (6 angka)<input name="pin" required maxlength="6" inputmode="numeric" pattern="[0-9]{6}" title="6 angka" autocomplete="off" class="code"></label>
+  <p class="error" role="alert"></p>
+  <button class="primary big">Masuk</button>
+</form>
+<p class="muted">Kode room dan PIN diberikan oleh admin.</p>
+</main><script src="common.js"></script><script src="join.js"></script></body></html>

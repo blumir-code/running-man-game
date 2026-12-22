@@ -1,0 +1,9 @@
+{
+  "name": "running-man-investment-game",
+  "version": "1.0.0",
+  "description": "Running Man - The Investment Game",
+  "private": true,
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node --test test.js" },
+  "engines": { "node": ">=18" }
+}

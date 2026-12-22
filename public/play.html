@@ -1,0 +1,17 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><link rel="stylesheet" href="app.css"><title>Peserta · Running Man Investment Game</title></head>
+<body><main id="app" class="player" hidden>
+<header id="top"></header>
+<nav class="tabs" id="nav"><button data-tab="market">Pasar</button><button data-tab="folio">Portofolio</button><button data-tab="transfer">Transfer</button><button data-tab="board">Peringkat</button><button data-tab="log">Riwayat</button></nav>
+<section data-panel="market" id="market"></section>
+<section data-panel="folio" id="folio"></section>
+<section data-panel="transfer"><h2>Transfer Running Money</h2>
+  <form id="transfer"><label>Penerima<select name="to" required></select></label>
+  <label>Nominal (RM)<input name="amount" type="number" inputmode="numeric" min="1" step="1" required></label>
+  <p class="muted" id="tinfo"></p><button class="primary">Lanjut</button></form></section>
+<section data-panel="board" id="board"></section>
+<section data-panel="log" id="log"></section>
+<footer><button class="quiet" id="logout">Keluar</button></footer>
+</main>
+<dialog id="trade"><form></form></dialog>
+<dialog id="naming"><form><h2>Siapa nama Anda?</h2><label>Nama yang tampil di peringkat<input name="name" required maxlength="30" autocomplete="off"></label><p class="error" role="alert"></p><button class="primary">Simpan</button></form></dialog>
+<script src="common.js"></script><script src="play.js"></script></body></html>
